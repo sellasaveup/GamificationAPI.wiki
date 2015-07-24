@@ -3,10 +3,15 @@
 **Sella's Gamification Framework** is a **Game Mechanics(GM) Engine** designed to apply enjoyable and more engaged user experience.  This engine can be integrated to increase Customer Engagement, Employee Engagement driven by Business Goals.
 
 Gaming mechanics is not a one time promotional campaign but it is a continuous process to understand and collaborate with customers more socially, collect feedback and improve business by adding value to attain high customer satisfaction such as - 
+
 ▪   Increase awareness of the products
+
 ▪   Increase product penetration by understanding the customer needs
+
 ▪   Raise number of socially engaged users to strengthen continuous long term customer relationship.  
+
 ▪   Continuously monitor and strategies business goals in alignment with the customer expectation.
+
  
 The business goals and value can be achieved by only having a motivated and strategically aligned team of employees.  Gaming mechanics also helps to drive and set KPIs for the employees aligned towards business goals through providing motivation techniques such as Points, Badges, LeaderBoard (PBL) and build short term KPIs using more quantitative and qualitative rewards mechanism. 
 
