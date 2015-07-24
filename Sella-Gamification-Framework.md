@@ -16,10 +16,25 @@ We have design this new **Game Mechanics(GM) Engine** to help our Bank to achiev
 Employee Engagement such Project Management platform and Learning platform.
 
 Integration to this GM can be achieved in simple steps - 
-Design - 
 
+_1. Design Thinking_
+Do Customer Experience Management though Journey Mapping to understand the touch points where Gaming Mechanics is required.
+Apply _**Gaming design patterns**_ in three stages - 
 
-Features - 
+Come and Try 
+
+Bring Friends  
+
+Come Back
+
+_2. Do Experimentation and System Thinking_ 
+
+_3. Integrate with Gaming Engine to pull and push behaviours._
+
+_4. Analyse and Iterate_ 
+Analyse the trends of game dynamics applied in your process using data analytics and A/B Testing.  Iterate again with new games to improve and to remove gaming fatigue.
+
+**Features** - 
 you can plugin your site with challenges in which your users can participate.  Challenges communicate a user by offering to learn and try new things and constantly feedback about the progress. 
 
 Each _**Challenges**_ are associated with a _**Action**_. Users on your site will be able to perform predefined actions or simply-defined new actions and receive virtual rewards such as points for these actions.  These points can be rewarded 
